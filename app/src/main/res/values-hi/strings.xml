@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">पीछे का सच</string>
+    <string name="tagline">पैकेट के पीछे का सच — आसान हिंदी और अंग्रेज़ी में</string>
+    <string name="offline_badge">100% ऑफलाइन · फोटो फोन से बाहर नहीं जाती</string>
+
+    <!-- Language Toggle -->
+    <string name="lang_hi">हिंदी</string>
+    <string name="lang_en">English</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_history">हिस्ट्री</string>
+    <string name="nav_dictionary">शब्दकोश</string>
+    <string name="nav_method">फॉर्मूला</string>
+
+    <!-- Home Screen -->
+    <string name="home_hero_title">जानें पैकेट के अंदर क्या है</string>
+    <string name="home_hero_subtitle">किसी भी खाने के पैकेट के पीछे लिखे पोषण और सामग्री (ingredients) की फोटो लें।</string>
+    <string name="cta_scan_label">पैकेट लेबल स्कैन करें</string>
+    <string name="cta_scan_desc">ऑफलाइन फोटो OCR · बिना बारकोड भी काम करता है</string>
+    <string name="cta_barcode">बारकोड शॉर्टकट (बोनस)</string>
+    <string name="cta_barcode_desc">बारकोड मिले तो तुरंत रिजल्ट, वरना लेबल फोटो से पूरा विश्लेषण</string>
+
+    <!-- Sample / Preview Section -->
+    <string name="recent_scans_title">हाल के स्कैन</string>
+    <string name="recent_scans_empty">अभी कोई पैकेट स्कैन नहीं हुआ है। पहला पैकेट स्कैन करके शुगर के चम्मच, नमक और सामग्री देखें।</string>
+    <string name="quick_links_title">लेबल को समझें</string>
+    <string name="method_card_title">पारदर्शी स्कोरिंग फॉर्मूला v1</string>
+    <string name="method_card_desc">प्रति 100g के नियम और स्रोत देखें। किसी ब्रांड से पैसा नहीं।</string>
+    <string name="dict_card_title">सामग्री और INS शब्दकोश</string>
+    <string name="dict_card_desc">पाम ऑयल, मैदा, छिपी शुगर और INS नंबर आसान भाषा में।</string>
+
+    <!-- Placeholder Phase 2+ Screens -->
+    <string name="coming_phase_2">कैमरा और ऑफलाइन OCR फेज़ 2 में आ रहा है</string>
+    <string name="coming_phase_4">बारकोड और Open Food Facts फेज़ 4 में आ रहा है</string>
+    <string name="coming_phase_5">लोकल हिस्ट्री और INS शब्दकोश फेज़ 5 में आ रहा है</string>
+    <string name="back_to_home">होम पर वापस जाएं</string>
+
+    <!-- Method / Disclaimer -->
+    <string name="disclaimer_title">ज़रूरी सूचना</string>
+    <string name="disclaimer_body">यह ऐप पैकेट के लेबल की जानकारी एक साफ फॉर्मूले से समझाता है। यह मेडिकल डिवाइस नहीं है और किसी बीमारी का इलाज या पहचान नहीं करता। स्कोर लेबल की जानकारी पर आधारित है, जो बदल सकती है। अपनी सेहत के लिए डॉक्टर या डाइटीशियन की सलाह लें।</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_lang">ऐप की भाषा</string>
+    <string name="settings_ads_flag">विज्ञापन और प्रीमियम फ्लैग: बंद (MVP)</string>
+</resources>

@@ -1,0 +1,18 @@
+{
+  "formulaVersion": "v1.0",
+  "inspiredBy": "Updated Nutri-Score (2024) + ICMR-NIN 2024 / FSSAI 2020 reference limits",
+  "dailyReference": {
+    "addedSugarIdealGrams": 25.0,
+    "addedSugarFssaiRdaGrams": 50.0,
+    "saltMaxGrams": 5.0,
+    "sodiumMaxMg": 2000.0,
+    "saturatedFatMaxGrams": 22.0,
+    "transFatMaxGrams": 2.0,
+    "teaspoonSugarGrams": 4.0
+  },
+  "verdictBands": {
+    "green": { "minScore": 70, "maxScore": 100, "maxLetter": "B" },
+    "yellow": { "minScore": 40, "maxScore": 69, "maxLetter": "C" },
+    "red": { "minScore": 0, "maxScore": 39, "maxLetter": "E" }
+  }
+}

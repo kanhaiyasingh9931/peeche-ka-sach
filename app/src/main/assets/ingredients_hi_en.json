@@ -1,0 +1,149 @@
+{
+  "dictionaryVersion": "v1.1",
+  "entries": [
+    {
+      "id": "palm_oil",
+      "keywords": ["palm oil", "palmolein", "refined palmolein", "palm kernel"],
+      "nameHi": "पाम ऑयल / पामोलिन",
+      "nameEn": "Palm Oil / Palmolein",
+      "severity": "flag",
+      "noteHi": "सैचुरेटेड फैट ज़्यादा होता है। रोज़ के स्नैक्स में सीमित रखें।",
+      "noteEn": "High in saturated fat. Keep daily intake limited."
+    },
+    {
+      "id": "vanaspati",
+      "keywords": ["vanaspati", "hydrogenated", "partially hydrogenated"],
+      "nameHi": "वनस्पति / हाइड्रोजेनेटेड फैट",
+      "nameEn": "Vanaspati / Hydrogenated Fat",
+      "severity": "flag",
+      "noteHi": "इसमें ट्रांस फैट होने की संभावना रहती है।",
+      "noteEn": "May contain trans fats; limit frequent intake."
+    },
+    {
+      "id": "maida",
+      "keywords": ["refined wheat flour", "maida"],
+      "nameHi": "मैदा (रिफाइंड गेहूं का आटा)",
+      "nameEn": "Refined Wheat Flour (Maida)",
+      "severity": "flag",
+      "noteHi": "फाइबर कम होता है। अगर यह पहला ingredient है तो पैकेट में मुख्य हिस्सा मैदा है।",
+      "noteEn": "Low in fibre. If listed first, it is the primary ingredient."
+    },
+    {
+      "id": "hidden_sugar",
+      "keywords": ["maltodextrin", "invert syrup", "liquid glucose", "high fructose", "jaggery powder"],
+      "nameHi": "छिपी हुई शुगर",
+      "nameEn": "Hidden / Added Sugars",
+      "severity": "flag",
+      "noteHi": "ये अलग नामों से डाली गई शुगर ही हैं (गुड़ पाउडर भी शुगर में गिना जाता है)।",
+      "noteEn": "Alternative forms of added sugar (jaggery powder also counts as sugar)."
+    },
+    {
+      "id": "ins_102",
+      "keywords": ["ins 102", "102", "tartrazine"],
+      "nameHi": "INS 102 — टार्ट्राज़ीन (पीला रंग)",
+      "nameEn": "INS 102 — Tartrazine (Yellow Colour)",
+      "severity": "flag",
+      "noteHi": "कृत्रिम पीला फूड कलर; नमकीन और मिठाइयों में इस्तेमाल होता है।",
+      "noteEn": "Synthetic yellow food dye commonly used in snacks and drinks."
+    },
+    {
+      "id": "ins_110",
+      "keywords": ["ins 110", "110", "sunset yellow"],
+      "nameHi": "INS 110 — सनसेट येलो",
+      "nameEn": "INS 110 — Sunset Yellow",
+      "severity": "flag",
+      "noteHi": "कृत्रिम नारंगी-पीला फूड कलर।",
+      "noteEn": "Synthetic orange-yellow food colour."
+    },
+    {
+      "id": "ins_120",
+      "keywords": ["ins 120", "120", "carmine", "cochineal"],
+      "nameHi": "INS 120 — कारमाइन (लाल रंग)",
+      "nameEn": "INS 120 — Carmine / Cochineal",
+      "severity": "flag",
+      "noteHi": "यह रंग कीड़ों (cochineal) से बनता है — शाकाहारी/जैन/हलाल के लिए ध्यान दें।",
+      "noteEn": "Derived from cochineal insects — important for Veg/Jain/Halal checks."
+    },
+    {
+      "id": "ins_122",
+      "keywords": ["ins 122", "122", "carmoisine"],
+      "nameHi": "INS 122 — कार्मोइसिन",
+      "nameEn": "INS 122 — Carmoisine",
+      "severity": "flag",
+      "noteHi": "सिंथेटिक लाल फूड कलर।",
+      "noteEn": "Synthetic red food colour."
+    },
+    {
+      "id": "ins_129",
+      "keywords": ["ins 129", "129", "allura red"],
+      "nameHi": "INS 129 — अल्यूरा रेड",
+      "nameEn": "INS 129 — Allura Red",
+      "severity": "flag",
+      "noteHi": "सिंथेटिक लाल रंग, कैंडी व ड्रिंक्स में मिलता है।",
+      "noteEn": "Synthetic red dye used in candies and beverages."
+    },
+    {
+      "id": "ins_133",
+      "keywords": ["ins 133", "133", "brilliant blue"],
+      "nameHi": "INS 133 — ब्रिलियंट ब्लू",
+      "nameEn": "INS 133 — Brilliant Blue",
+      "severity": "flag",
+      "noteHi": "सिंथेटिक नीला फूड कलर।",
+      "noteEn": "Synthetic blue food colour."
+    },
+    {
+      "id": "ins_211",
+      "keywords": ["ins 211", "211", "sodium benzoate"],
+      "nameHi": "INS 211 — सोडियम बेंज़ोएट",
+      "nameEn": "INS 211 — Sodium Benzoate",
+      "severity": "flag",
+      "noteHi": "अचार, सॉस और कोल्ड ड्रिंक्स में इस्तेमाल होने वाला प्रिजर्वेटिव।",
+      "noteEn": "Common preservative used in sauces, pickles, and acidic drinks."
+    },
+    {
+      "id": "ins_319",
+      "keywords": ["ins 319", "319", "tbhq"],
+      "nameHi": "INS 319 — TBHQ",
+      "nameEn": "INS 319 — TBHQ Antioxidant",
+      "severity": "flag",
+      "noteHi": "तले हुए चिप्स/नमकीन को बासी होने से रोकने वाला सिंथेटिक एंटीऑक्सीडेंट।",
+      "noteEn": "Synthetic antioxidant used in fried snacks to delay rancidity."
+    },
+    {
+      "id": "ins_621",
+      "keywords": ["ins 621", "621", "msg", "monosodium glutamate"],
+      "nameHi": "INS 621 — MSG (मोनोसोडियम ग्लूटामेट)",
+      "nameEn": "INS 621 — MSG (Flavour Enhancer)",
+      "severity": "flag",
+      "noteHi": "नूडल्स और स्नैक्स में स्वाद बढ़ाने के लिए इस्तेमाल होता है।",
+      "noteEn": "Flavour enhancer commonly used in noodles and savoury snacks."
+    },
+    {
+      "id": "ins_955",
+      "keywords": ["ins 955", "955", "sucralose", "ins 950", "acesulfame"],
+      "nameHi": "INS 955 / 950 — आर्टिफिशियल स्वीटनर",
+      "nameEn": "INS 955 / 950 — Artificial Sweeteners",
+      "severity": "flag",
+      "noteHi": "सुक्रालोज़ / एसेसल्फेम-के; 'नो शुगर' ड्रिंक्स में मीठापन देने के लिए।",
+      "noteEn": "Non-sugar sweeteners (Sucralose / Acesulfame-K) used in diet drinks."
+    },
+    {
+      "id": "ins_330",
+      "keywords": ["ins 330", "330", "citric acid"],
+      "nameHi": "INS 330 — साइट्रिक एसिड",
+      "nameEn": "INS 330 — Citric Acid",
+      "severity": "neutral",
+      "noteHi": "नींबू जैसा खट्टापन और ताज़गी रखने के लिए इस्तेमाल होता है; सामान्य मात्रा में ठीक माना जाता है।",
+      "noteEn": "Acidity regulator naturally found in citrus fruits; generally benign."
+    },
+    {
+      "id": "ins_300",
+      "keywords": ["ins 300", "300", "ascorbic acid", "vitamin c"],
+      "nameHi": "INS 300 — एस्कॉर्बिक एसिड (विटामिन C)",
+      "nameEn": "INS 300 — Ascorbic Acid (Vitamin C)",
+      "severity": "neutral",
+      "noteHi": "विटामिन C आधारित एंटीऑक्सीडेंट; हर INS नंबर खराब नहीं होता।",
+      "noteEn": "Vitamin C antioxidant; shows that not all INS codes are concerns."
+    }
+  ]
+}
