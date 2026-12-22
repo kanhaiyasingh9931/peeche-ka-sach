@@ -111,6 +111,7 @@ fun PeecheKaSachNavHost(
             composable(Routes.HOME) {
                 HomeScreen(
                     currentLang = currentLang,
+                    recentScans = historyItems,
                     onToggleLanguage = onToggleLanguage,
                     onScanLabelClick = { navController.navigate(Routes.SCAN_LABEL) },
                     onBarcodeClick = { navController.navigate(Routes.BARCODE) },

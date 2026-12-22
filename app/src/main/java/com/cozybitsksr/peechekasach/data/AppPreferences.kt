@@ -10,7 +10,7 @@ import kotlinx.coroutines.flow.map
 private val Context.dataStore by preferencesDataStore(name = "peeche_ka_sach_prefs")
 
 object FeatureFlags {
-    const val ADS_ENABLED = false
+    const val ADS_ENABLED = true
     const val BILLING_ENABLED = false
     const val OPT_IN_SYNC_ENABLED = false
 }

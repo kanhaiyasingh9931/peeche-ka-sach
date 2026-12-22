@@ -41,6 +41,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.cozybitsksr.peechekasach.R
+import com.cozybitsksr.peechekasach.data.ScanHistoryEntity
 import com.cozybitsksr.peechekasach.ui.theme.BorderSubtle
 import com.cozybitsksr.peechekasach.ui.theme.BrandForest
 import com.cozybitsksr.peechekasach.ui.theme.BrandForestContainer
@@ -49,6 +50,7 @@ import com.cozybitsksr.peechekasach.ui.theme.InkSecondary
 @Composable
 fun HomeScreen(
     currentLang: String,
+    recentScans: List<ScanHistoryEntity> = emptyList(),
     onToggleLanguage: (String) -> Unit,
     onScanLabelClick: () -> Unit,
     onBarcodeClick: () -> Unit,
@@ -205,11 +207,44 @@ fun HomeScreen(
                 shape = RoundedCornerShape(16.dp),
                 modifier = Modifier.fillMaxWidth(),
             ) {
-                Text(
-                    text = stringResource(R.string.recent_scans_empty),
-                    style = MaterialTheme.typography.bodyMedium,
-                    modifier = Modifier.padding(16.dp),
-                )
+                if (recentScans.isEmpty()) {
+                    Text(
+                        text = stringResource(R.string.recent_scans_empty),
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.padding(16.dp),
+                    )
+                } else {
+                    Column(
+                        modifier = Modifier.padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(10.dp),
+                    ) {
+                        recentScans.take(3).forEach { scan ->
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Column(modifier = Modifier.weight(1f)) {
+                                    Text(
+                                        text = scan.productName.ifBlank { scan.brand.ifBlank { "Scanned Packet" } },
+                                        style = MaterialTheme.typography.titleSmall,
+                                        fontWeight = FontWeight.SemiBold,
+                                    )
+                                    val reason = if (currentLang == "hi") scan.topReasonHi else scan.topReasonEn
+                                    if (reason.isNotBlank()) {
+                                        Text(text = reason, style = MaterialTheme.typography.bodySmall)
+                                    }
+                                }
+                                Text(
+                                    text = "${scan.score}/100",
+                                    style = MaterialTheme.typography.titleSmall,
+                                    fontWeight = FontWeight.Bold,
+                                    color = BrandForest,
+                                )
+                            }
+                        }
+                    }
+                }
             }
         }
 

@@ -159,40 +159,6 @@ fun SettingsScreen(
                 }
             }
 
-            Card(
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-                border = BorderStroke(1.dp, BorderSubtle),
-                shape = RoundedCornerShape(16.dp),
-                modifier = Modifier.fillMaxWidth(),
-            ) {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(16.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                ) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = if (currentLang == "hi") "कंट्रीब्यूट (Opt-in)" else "Contribute Verified Scans (Opt-in)",
-                            style = MaterialTheme.typography.titleMedium,
-                        )
-                        Text(
-                            text = if (currentLang == "hi") {
-                                "डिफ़ॉल्ट रूप से बंद है; कोई भी फोटो बिना अनुमति सर्वर पर नहीं जाती।"
-                            } else {
-                                "Off by default; photos never leave your phone without opt-in."
-                            },
-                            style = MaterialTheme.typography.bodyMedium,
-                        )
-                    }
-                    Switch(
-                        checked = contributeOptIn,
-                        onCheckedChange = { contributeOptIn = it },
-                    )
-                }
-            }
-
             InfoSectionCard(
                 title = if (currentLang == "hi") "प्राइवेसी पॉलिसी (Privacy Policy)" else "Privacy Policy",
                 body = if (currentLang == "hi") {
@@ -211,7 +177,7 @@ fun SettingsScreen(
             )
 
             Text(
-                text = "${stringResource(R.string.settings_ads_flag)} (ads=${FeatureFlags.ADS_ENABLED}, billing=${FeatureFlags.BILLING_ENABLED})",
+                text = stringResource(R.string.settings_ads_flag),
                 style = MaterialTheme.typography.bodyMedium,
             )
 

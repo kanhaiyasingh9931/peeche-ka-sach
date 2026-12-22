@@ -8,6 +8,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.core.os.LocaleListCompat
+import com.cozybitsksr.peechekasach.ads.AdManager
 import com.cozybitsksr.peechekasach.data.AppPreferences
 import com.cozybitsksr.peechekasach.ui.navigation.PeecheKaSachNavHost
 import com.cozybitsksr.peechekasach.ui.theme.PeecheKaSachTheme
@@ -22,6 +23,7 @@ class MainActivity : AppCompatActivity() {
         val prefs = AppPreferences(applicationContext)
         val initialLang = runBlocking { prefs.languageFlow.first() }
         applyAppLocale(initialLang)
+        AdManager.requestConsentAndInit(this)
 
         setContent {
             val currentLang by prefs.languageFlow.collectAsState(initial = initialLang)
