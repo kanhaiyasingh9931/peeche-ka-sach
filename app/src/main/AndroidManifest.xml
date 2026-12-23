@@ -36,10 +36,10 @@
                 android:resource="@xml/file_paths" />
         </provider>
 
-        <!-- Google AdMob App ID (Test ID — replace with real ID from AdMob console before Play Store release) -->
+        <!-- Google AdMob App ID (Production - com.cozybitsksr.peechekasach) -->
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-3940256099942544~3347511713" />
+            android:value="ca-app-pub-2327433020011177~4213934831" />
     </application>
 
 </manifest>
